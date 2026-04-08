@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dream/Void Sandbox | Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="dream">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-layer bg-1" aria-hidden="true"></div>
+  <div class="bg-layer bg-2" aria-hidden="true"></div>
+  <div class="bg-layer bg-3" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🌙</span>
+      <strong>Dream/Void Sandbox</strong>
+    </div>
+
+    <button class="hamburger" aria-controls="primary-nav" aria-expanded="false" aria-label="Menu">☰</button>
+
+    <nav id="primary-nav" class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="sandbox.html">Sandbox</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="toolbar">
+      <button id="themeToggle" class="btn outline small" aria-pressed="false" aria-label="Toggle theme">Toggle Theme</button>
+      <select id="weatherSelect" class="select small" aria-label="Weather effect">
+        <option value="none">Weather: None</option>
+        <option value="rain">Weather: Rain</option>
+        <option value="snow">Weather: Snow</option>
+        <option value="stars">Weather: Stars</option>
+        <option value="fog">Weather: Fog</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero card edge-glow reveal">
+      <h1 class="title-glow typewriter"
+          data-type='["Hello There","Welcome to the Sandbox","Dreamscape Meets Voidspace"]'>
+        Welcome to the Sandbox
+      </h1>
+      <p class="lead" id="randomLine">Loading a dreamy line…</p>
+      <div class="cta-row">
+        <a class="btn pulse" href="sandbox.html">Open the Interactive Sandbox</a>
+
+        <!-- switched to data attributes so the modal works everywhere -->
+        <button
+          class="btn outline"
+          data-open-modal
+          data-modal-title="What is this site?"
+          data-modal-desc="A mini showcase of HTML, CSS, and JavaScript: theme toggles, weather effects, gallery lightbox, canvas starfield with planets, and playful UI interactions."
+        >
+          What is this?
+        </button>
+      </div>
+    </section>
+
+    <section class="grid-3 reveal">
+      <article class="card edge-glow">
+        <h2>Semantic HTML</h2>
+        <p>Landmarks, a11y, and clear structure.</p>
+      </article>
+      <article class="card edge-glow">
+        <h2>Responsive CSS</h2>
+        <p>Grid utilities, glassmorphism, theme variables.</p>
+      </article>
+      <article class="card edge-glow">
+        <h2>Interactive JS</h2>
+        <p>Theme + weather, typewriter, particles, modals.</p>
+      </article>
+    </section>
+
+    <section class="card edge-glow reveal">
+      <h2>Live Color Theme Tweaks</h2>
+      <p>Drag sliders to explore CSS variables in real-time.</p>
+      <div class="controls">
+        <label>Accent Hue <input type="range" id="accentHue" min="0" max="360" value="310"></label>
+        <label>Accent Sat <input type="range" id="accentSat" min="0" max="100" value="90"></label>
+        <label>Accent Light <input type="range" id="accentLight" min="20" max="90" value="75"></label>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer glass">
+    <small>&copy; 2025 Dream/Void Sandbox.</small>
+  </footer>
+
+  <!-- Accessible modal (shared across pages) -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true"
+       aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <div class="modal-content card edge-glow">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <h2 id="modalTitle">More Info</h2>
+      <p id="modalDesc">This modal is controlled with JavaScript and is fully accessible.</p>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dream/Void Sandbox | Gallery</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="dream">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-layer bg-1" aria-hidden="true"></div>
+  <div class="bg-layer bg-2" aria-hidden="true"></div>
+  <div class="bg-layer bg-3" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <div class="brand"><span class="logo" aria-hidden="true">🌙</span><strong>Dream/Void Sandbox</strong></div>
+    <button class="hamburger" aria-controls="primary-nav" aria-expanded="false" aria-label="Menu">☰</button>
+    <nav id="primary-nav" class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="gallery.html">Gallery</a></li>
+        <li><a href="sandbox.html">Sandbox</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="toolbar">
+      <button id="themeToggle" class="btn outline small" aria-pressed="false">Toggle Theme</button>
+      <select id="weatherSelect" class="select small">
+        <option value="none">Weather: None</option>
+        <option value="rain">Weather: Rain</option>
+        <option value="snow">Weather: Snow</option>
+        <option value="stars">Weather: Stars</option>
+        <option value="fog">Weather: Fog</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="title-glow">Gallery</h1>
+    <p class="small-muted">Click an image to open the lightbox.</p>
+
+    <section class="card edge-glow reveal">
+      <div class="gallery-grid">
+        <!-- Each item -->
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g1-thumb.jpg"
+               data-full="assets/img/gallery/g1.jpg"
+               alt="Nebula bloom over a dark horizon"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Cat on a Cloud</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g2-thumb.jpg"
+               data-full="assets/img/gallery/g2.jpg"
+               alt="Ringed planet with violet glow"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Flowerbed</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g3-thumb.jpg"
+               data-full="assets/img/gallery/g3.jpg"
+               alt="Starfield drifting through the void"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Drifting Cosmos</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g4-thumb.jpg"
+               data-full="assets/img/gallery/g4.jpg"
+               alt="Moonlit dunes under aurora"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Dawning Stars</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g5-thumb.jpg"
+               data-full="assets/img/gallery/g5.jpg"
+               alt="Crystal lake reflecting constellations"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Cloudy Moon</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g6-thumb.jpg"
+               data-full="assets/img/gallery/g6.jpg"
+               alt="Cosmic clouds with golden edge"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Starry Night</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g7-thumb.jpg"
+               data-full="assets/img/gallery/g7.jpg"
+               alt="Comet trail slicing the sky"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Cosmic River</figcaption>
+        </figure>
+
+        <figure>
+          <img class="lightboxable"
+               src="assets/img/gallery/g8-thumb.jpg"
+               data-full="assets/img/gallery/g8.jpg"
+               alt="Deep-space vista with twin moons"
+               width="480" height="320" loading="lazy">
+          <figcaption class="small-muted">Silent Moon</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer glass"><small>&copy; 2025 Dream/Void Sandbox.</small></footer>
+
+  <!-- Global lightbox you already have JS for -->
+  <div class="lightbox" id="lightbox"><img alt="lightbox image"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

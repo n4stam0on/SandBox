@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dream/Void Sandbox | About</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="dream">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-layer bg-1" aria-hidden="true"></div>
+  <div class="bg-layer bg-2" aria-hidden="true"></div>
+  <div class="bg-layer bg-3" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <div class="brand"><span class="logo" aria-hidden="true">🌙</span><strong>Dream/Void Sandbox</strong></div>
+    <button class="hamburger" aria-controls="primary-nav" aria-expanded="false" aria-label="Menu">☰</button>
+    <nav id="primary-nav" class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="sandbox.html">Sandbox</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="toolbar">
+      <button id="themeToggle" class="btn outline small" aria-pressed="false">Toggle Theme</button>
+      <select id="weatherSelect" class="select small">
+        <option value="none">Weather: None</option><option value="rain">Weather: Rain</option>
+        <option value="snow">Weather: Snow</option><option value="stars">Weather: Stars</option><option value="fog">Weather: Fog</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="title-glow">About This Sandbox</h1>
+    <div class="grid-2 reveal">
+      <div class="card">
+        <h2>What This Demonstrates</h2>
+        <ul>
+          <li>Semantic HTML + Accessibility</li>
+          <li>CSS variables, themes, responsive layout</li>
+          <li>JavaScript DOM, animation, localStorage</li>
+          <li>Canvas drawing (starfield)</li>
+          <li>Lightbox, modal, typewriter, cursor trail</li>
+        </ul>
+      </div>
+      <div class="card edge-glow">
+        <h2>“Modified from class” Notes</h2>
+        <p>Inline comments mark extended features from class snippets to meet the rubric.</p>
+        <button id="openModal" class="btn small">Show Modal</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer glass"><small>&copy; 2025 Dream/Void Sandbox.</small></footer>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true"
+       aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <div class="modal-content card edge-glow">
+      <button class="modal-close" aria-label="Close modal">✕</button>
+      <h2 id="modalTitle">More Info</h2>
+      <p id="modalDesc">This modal is controlled with JavaScript and is fully accessible.</p>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
